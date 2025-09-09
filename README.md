@@ -1,4 +1,4 @@
-# Bypass-Echo---Leak-Strings
+# Bypass-Echo-Leak-Strings
 What’s Inside? detect hashes.txt This file is a wannabe blacklist of SHA1 hashes for various known cheats, spoofers, and cleaners. Spoiler: 90% of these tools are public, outdated, or renamed in two seconds. Enjoy trying to catch "Free Cheat" with a static hash 😂​
 
 mas detect strings.txt / detect strings.txt Literal string comparisons like tzx.zip, settings.cock (nice), and even DLLs like USBDeview.dll. A 10-year-old malware scanner could do better. They even detect their own leaked rar passwords... zero obfuscation, zero effort​​
